@@ -7,6 +7,8 @@ Sistema revolucionário de gestão hospitalar desenvolvido para GitHub Pages, ba
 **Inventor:** Adevilson de Lima - Estudante ADS Anhanguera  
 **Tecnologias:** HTML5, CSS3, JavaScript ES6+  
 **Compatibilidade:** Todos os navegadores modernos  
+## acessar Link do projeto clinica ordinix-123: 
+https://diesellima1.github.io/web-ordinix-123-sistema-clinica
 
 ## 🚀 Funcionalidades Principais
 
